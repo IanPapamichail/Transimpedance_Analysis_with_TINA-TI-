@@ -27,8 +27,6 @@ This work was developed as part of the final project for the **Optoelectronics**
 ## Author
 
 **Papamichail Nickolas Adrianos**  
-Student ID: **2806**  
-Course: **Optoelectronics**  
 Year: **2026**
 
 ---
